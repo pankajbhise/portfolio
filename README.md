@@ -19,4 +19,4 @@ portfolio/
 - Add `profile-pic.jpg` to `assets/images/` to replace the "PB" avatar fallback.
 - Add `Pankaj_Bhise_Resume.pdf` to `assets/` so the "Download Resume" button works.
 - Add your GitHub URL in the social row in `index.html` (`#contact` section).
-- No build step required — open `index.html` directly or serve the folder with any static file server.
+- No build step required — open `index.html` directly or serve the folder with any static file server....
