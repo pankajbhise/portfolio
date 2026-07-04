@@ -1,0 +1,71 @@
+/* =========================================================
+   responsive.css
+   All viewport/breakpoint rules, ordered from largest to
+   smallest so later rules correctly override earlier ones.
+   ========================================================= */
+
+/* ---------- ≤ 900px : hero stacks, visual moves above text ---------- */
+@media (max-width: 900px){
+  .hero{
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding-top: calc(var(--nav-h) + 40px);
+  }
+  .hero p.lead{ margin-inline: auto; }
+  .hero-cta,
+  .hero-meta{ justify-content: center; }
+  .hero-visual{ order: -1; }
+  .hero-badge{ right: 6%; }
+}
+
+/* ---------- ≤ 860px : nav collapses into mobile menu, about stacks ---------- */
+@media (max-width: 860px){
+  .nav-links{
+    position: fixed;
+    top: var(--nav-h);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    padding: 10px;
+    transform: translateY(-8px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .2s ease, transform .2s ease;
+  }
+  .nav-links.open{
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+  .nav-links a{ padding: 12px 14px; }
+  .nav-burger{ display: flex; }
+
+  .about-grid{ grid-template-columns: 1fr; }
+}
+
+/* ---------- ≤ 760px : contact layout stacks ---------- */
+@media (max-width: 760px){
+  .contact-wrap{ grid-template-columns: 1fr; }
+  .form-row{ grid-template-columns: 1fr; }
+}
+
+/* ---------- ≤ 560px : tighter spacing and type scale for small phones ---------- */
+@media (max-width: 560px){
+  section{ padding: 90px 0 60px; }
+  section:first-of-type{ padding-top: calc(var(--nav-h) + 40px); }
+  .container{ padding: 0 18px; }
+
+  .hero-cta{ flex-direction: column; align-items: stretch; }
+  .hero-cta .btn{ width: 100%; }
+  .hero-meta{ flex-direction: column; align-items: center; gap: 10px; }
+
+  .stat-grid{ grid-template-columns: 1fr; }
+  .hero-badge{ position: static; margin-top: 14px; display: inline-flex; }
+
+  .timeline{ padding-left: 26px; }
+  .tl-dot{ left: -34px; }
+}

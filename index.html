@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pankaj Bhise — Full-Stack .NET Developer with 2.5+ years of experience building scalable web applications with C#, .NET Core, ASP.NET MVC and SQL Server." />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Pankaj Bhise | Full-Stack .NET Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-theme="dark">
+
+<!-- ================= NAVBAR ================= -->
+<header>
+  <nav class="nav" aria-label="Primary">
+    <a href="#hero" class="brand">Pankaj<span>.</span>Bhise</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">🌙</button>
+      <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section id="hero" class="container hero">
+  <div class="hero-text reveal">
+    <p class="hero-eyebrow">👋 Hi, I'm</p>
+    <h1>Pankaj Bhise <span class="grad">.NET Developer</span></h1>
+    <p class="typing-line" id="typingLine" aria-hidden="true">
+      <span id="typingText"></span><span class="cursor"></span>
+    </p>
+    <p class="lead">
+      Full-stack .NET developer with 2.5+ years of experience designing and shipping scalable
+      web applications with C#, .NET Core, ASP.NET MVC, Web API, and SQL Server — currently
+      building HR and production systems at Maxxis Rubber India while growing into cloud and
+      modern full-stack practices.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="assets/Pankaj_Bhise_Resume.pdf" download class="btn btn-outline">⬇ Download Resume</a>
+      <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </div>
+    <div class="hero-meta">
+      <span>📍 Baramati, Maharashtra</span>
+      <span>✉️ pankajb.7100@gmail.com</span>
+      <span>📞 9822040515</span>
+    </div>
+  </div>
+
+  <div class="hero-visual reveal">
+    <div class="avatar-ring">
+      <div class="avatar-inner">
+        <img src="assets/images/profile-pic.jpg" alt="Portrait of Pankaj Bhise" onerror="this.remove()">
+        <span class="avatar-fallback">PB</span>
+      </div>
+    </div>
+    <p class="hero-badge"><span class="dot"></span> Open to opportunities</p>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container">
+    <p class="eyebrow reveal">About Me</p>
+    <h2 class="section-title reveal">A developer who enjoys turning business problems into clean, reliable software</h2>
+
+    <div class="about-grid">
+      <div class="reveal">
+        <p>
+          I'm a Software Developer with 2.5+ years of experience building scalable web applications
+          using C#, .NET Core, ASP.NET MVC, Web API, and Entity Framework. I care about strong OOP
+          fundamentals and proven design patterns — Dependency Injection, IoC, and MVC — because they're
+          what keep systems maintainable long after the first release.
+        </p>
+        <p>
+          I currently work at <strong>Maxxis Rubber India</strong>, developing HR and production systems
+          end-to-end. Before that, at Raintree Computing, I built and maintained web and desktop
+          applications and shipped reporting solutions used by real teams daily.
+        </p>
+        <p>
+          I'm actively deepening my cloud skills on <strong>Azure</strong> and enjoy Agile teams where
+          full-stack ownership and clear communication move projects forward. Longer term, I want to grow
+          into a lead full-stack engineering role where I can architect systems, mentor developers, and
+          keep exploring emerging tech.
+        </p>
+      </div>
+
+      <dl class="stat-grid reveal">
+        <div class="stat-card"><dt class="num">2.5+</dt><dd class="label">Years of Experience</dd></div>
+        <div class="stat-card"><dt class="num">3</dt><dd class="label">Production Projects Delivered</dd></div>
+        <div class="stat-card"><dt class="num">2</dt><dd class="label">Companies Worked With</dd></div>
+        <div class="stat-card"><dt class="num">8.26</dt><dd class="label">CGPA in Computer Engineering</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <div class="container">
+    <p class="eyebrow reveal">What I Work With</p>
+    <h2 class="section-title reveal">Technical Skills</h2>
+    <p class="section-sub reveal">Core languages, frameworks, and tools I use to design, build, and ship full-stack applications.</p>
+
+    <div class="skills-tabs reveal" id="skillsTabs" role="tablist" aria-label="Filter skills by category">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="backend">Backend</button>
+      <button data-filter="frontend">Frontend</button>
+      <button data-filter="database">Database</button>
+      <button data-filter="cloud">Cloud &amp; DevOps</button>
+      <button data-filter="tools">Tools</button>
+    </div>
+
+    <div class="skill-groups" id="skillGroups">
+      <div class="skill-group reveal" data-cat="backend">
+        <h3><span class="icon" aria-hidden="true">🧠</span> Backend</h3>
+        <div class="skill-item"><div class="row"><span>C#</span><span class="pct">90%</span></div><div class="bar"><span data-w="90"></span></div></div>
+        <div class="skill-item"><div class="row"><span>.NET Core / ASP.NET MVC</span><span class="pct">88%</span></div><div class="bar"><span data-w="88"></span></div></div>
+        <div class="skill-item"><div class="row"><span>Web API / REST</span><span class="pct">85%</span></div><div class="bar"><span data-w="85"></span></div></div>
+        <div class="skill-item"><div class="row"><span>Entity Framework / Dapper</span><span class="pct">82%</span></div><div class="bar"><span data-w="82"></span></div></div>
+      </div>
+
+      <div class="skill-group reveal" data-cat="frontend">
+        <h3><span class="icon" aria-hidden="true">🎨</span> Frontend</h3>
+        <div class="skill-item"><div class="row"><span>HTML / CSS</span><span class="pct">85%</span></div><div class="bar"><span data-w="85"></span></div></div>
+        <div class="skill-item"><div class="row"><span>JavaScript</span><span class="pct">75%</span></div><div class="bar"><span data-w="75"></span></div></div>
+        <div class="skill-item"><div class="row"><span>Bootstrap / DevExpress</span><span class="pct">80%</span></div><div class="bar"><span data-w="80"></span></div></div>
+      </div>
+
+      <div class="skill-group reveal" data-cat="database">
+        <h3><span class="icon" aria-hidden="true">🗄️</span> Database</h3>
+        <div class="skill-item"><div class="row"><span>SQL Server / T-SQL</span><span class="pct">88%</span></div><div class="bar"><span data-w="88"></span></div></div>
+        <div class="skill-item"><div class="row"><span>Stored Procedures</span><span class="pct">85%</span></div><div class="bar"><span data-w="85"></span></div></div>
+        <div class="skill-item"><div class="row"><span>Database Design</span><span class="pct">80%</span></div><div class="bar"><span data-w="80"></span></div></div>
+      </div>
+
+      <div class="skill-group reveal" data-cat="cloud">
+        <h3><span class="icon" aria-hidden="true">☁️</span> Cloud &amp; DevOps</h3>
+        <div class="skill-item"><div class="row"><span>Azure Cloud</span><span class="pct">60%</span></div><div class="bar"><span data-w="60"></span></div></div>
+        <div class="skill-item"><div class="row"><span>Git / GitHub</span><span class="pct">82%</span></div><div class="bar"><span data-w="82"></span></div></div>
+      </div>
+
+      <div class="skill-group reveal" data-cat="tools">
+        <h3><span class="icon" aria-hidden="true">🛠️</span> Tools &amp; Practices</h3>
+        <div class="skill-item"><div class="row"><span>Visual Studio / VS Code</span><span class="pct">90%</span></div><div class="bar"><span data-w="90"></span></div></div>
+        <div class="skill-item"><div class="row"><span>Agile / Scrum</span><span class="pct">78%</span></div><div class="bar"><span data-w="78"></span></div></div>
+        <div class="skill-item"><div class="row"><span>LINQ / OOP / DI / IoC</span><span class="pct">85%</span></div><div class="bar"><span data-w="85"></span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience">
+  <div class="container">
+    <p class="eyebrow reveal">Career Path</p>
+    <h2 class="section-title reveal">Professional Experience</h2>
+    <p class="section-sub reveal">Select a role to expand responsibilities, technologies, and key achievements.</p>
+
+    <div class="timeline reveal">
+      <article class="tl-item open">
+        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="tl-card" role="button" tabindex="0" aria-expanded="true">
+          <div class="tl-head">
+            <div>
+              <h3 class="tl-role">Assistant Developer</h3>
+              <p class="tl-company">Maxxis Rubber India Pvt. Ltd.</p>
+            </div>
+            <p class="tl-toggle">Ahmedabad · Apr 2025 – Present <span class="chev" aria-hidden="true">▾</span></p>
+          </div>
+          <div class="tl-body">
+            <ul>
+              <li>Developing HR and production-related software using ASP.NET Core MVC, .NET Core Web API, C#, Win Forms, and SQL Server.</li>
+              <li>Implementing new features and maintaining existing functionality across a full-stack environment.</li>
+              <li>Applying modern development tools and best practices for efficient, reliable application delivery.</li>
+              <li>Collaborating with cross-functional teams to deliver applications that streamline operations.</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tag">ASP.NET Core MVC</span><span class="tag">Web API</span><span class="tag">C#</span>
+              <span class="tag">Win Forms</span><span class="tag">SQL Server</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="tl-item">
+        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="tl-card" role="button" tabindex="0" aria-expanded="false">
+          <div class="tl-head">
+            <div>
+              <h3 class="tl-role">Jr .NET Developer</h3>
+              <p class="tl-company">Raintree Computing Pvt. Ltd.</p>
+            </div>
+            <p class="tl-toggle">Baramati · Oct 2023 – Feb 2025 <span class="chev" aria-hidden="true">▾</span></p>
+          </div>
+          <div class="tl-body">
+            <ul>
+              <li>Designed, developed, and maintained web and desktop applications using .NET Core, ASP.NET MVC, Web Forms, Win Forms, and SQL Server.</li>
+              <li>Enhanced UI/UX by integrating DevExpress components and Bootstrap.</li>
+              <li>Implemented reporting solutions with RDLC and Crystal Reports, improving reporting performance.</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tag">.NET Core</span><span class="tag">ASP.NET MVC</span><span class="tag">Web Forms</span>
+              <span class="tag">Win Forms</span><span class="tag">SQL Server</span><span class="tag">DevExpress</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects">
+  <div class="container">
+    <p class="eyebrow reveal">Selected Work</p>
+    <h2 class="section-title reveal">Featured Projects</h2>
+    <p class="section-sub reveal">Filter by technology to see relevant projects.</p>
+
+    <div class="filter-bar reveal" id="projectFilters" role="tablist" aria-label="Filter projects by technology">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="mvc">ASP.NET MVC</button>
+      <button data-filter="webapi">Web API</button>
+      <button data-filter="sql">SQL Server</button>
+      <button data-filter="jwt">JWT / Auth</button>
+    </div>
+
+    <div class="project-grid" id="projectGrid">
+      <article class="project-card reveal" data-cats="mvc sql">
+        <div class="project-banner" aria-hidden="true">My Maxxis · HR Portal</div>
+        <div class="project-body">
+          <h3>My Maxxis — HR Portal</h3>
+          <p>Centralized HR portal for managing end-to-end HR activities on a single platform.</p>
+          <ul>
+            <li>Uniform Management module for stock tracking, issuance, and inventory control.</li>
+            <li>Role-based access control (RBAC) for secure, permission-based data access.</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag">C#</span><span class="tag">ASP.NET MVC</span><span class="tag">Razor</span>
+            <span class="tag">SQL Server</span><span class="tag">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a class="disabled" aria-disabled="true" title="Private company project">💻 Source (Private)</a>
+            <a class="disabled" aria-disabled="true" title="Internal tool, no public demo">🔗 Live Demo (Internal)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-cats="sql">
+        <div class="project-banner" aria-hidden="true">Complaint Management</div>
+        <div class="project-body">
+          <h3>Customer Complaint Portal</h3>
+          <p>Enterprise-level complaint management system for issue tracking and resolution workflows.</p>
+          <ul>
+            <li>Automated complaint categorization, status tracking, and notifications.</li>
+            <li>Real-time email notifications and root-cause analysis for recurring issues.</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag">C#</span><span class="tag">ASP.NET</span><span class="tag">SQL Server</span><span class="tag">XML</span>
+          </div>
+          <div class="project-links">
+            <a class="disabled" aria-disabled="true" title="Private company project">💻 Source (Private)</a>
+            <a class="disabled" aria-disabled="true" title="Internal tool, no public demo">🔗 Live Demo (Internal)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-cats="webapi sql jwt">
+        <div class="project-banner" aria-hidden="true">Leave Management API</div>
+        <div class="project-body">
+          <h3>Employee Leave Management</h3>
+          <p>Web API-based system to streamline employee leave requests and approvals.</p>
+          <ul>
+            <li>Layered architecture with Dependency Injection for scalability and maintainability.</li>
+            <li>Leave request management, reporting dashboards, and SQL Server integration.</li>
+            <li>Secure role-based authentication and authorization using JWT.</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag">.NET Core Web API</span><span class="tag">Dapper</span>
+            <span class="tag">Entity Framework</span><span class="tag">SQL Server</span><span class="tag">JWT</span>
+          </div>
+          <div class="project-links">
+            <a class="disabled" aria-disabled="true" title="Private company project">💻 Source (Private)</a>
+            <a class="disabled" aria-disabled="true" title="Internal tool, no public demo">🔗 Live Demo (Internal)</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CERTIFICATIONS ================= -->
+<section id="certifications">
+  <div class="container">
+    <p class="eyebrow reveal">Credentials</p>
+    <h2 class="section-title reveal">Certifications</h2>
+    <div class="empty-state reveal">
+      <strong>No certifications added yet</strong>
+      <p class="muted">This section is ready to go — add a certification name, issuer, date, and credential link and it will appear here as a card.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section id="education">
+  <div class="container">
+    <p class="eyebrow reveal">Academic Background</p>
+    <h2 class="section-title reveal">Education</h2>
+
+    <div class="timeline reveal">
+      <article class="tl-item open">
+        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="tl-card" style="cursor:default;">
+          <div class="tl-head">
+            <div>
+              <h3 class="tl-role">BE, Computer Engineering</h3>
+              <p class="tl-company">RMD Sinhgad School of Engineering, Warje, Pune</p>
+            </div>
+            <p class="tl-meta">Aug 2019 – May 2023 · CGPA 8.26/10.0</p>
+          </div>
+        </div>
+      </article>
+      <article class="tl-item open">
+        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="tl-card" style="cursor:default;">
+          <div class="tl-head">
+            <div>
+              <h3 class="tl-role">HSC</h3>
+              <p class="tl-company">Maharashtra State Board</p>
+            </div>
+            <p class="tl-meta">2019 · 66.92%</p>
+          </div>
+        </div>
+      </article>
+      <article class="tl-item open">
+        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="tl-card" style="cursor:default;">
+          <div class="tl-head">
+            <div>
+              <h3 class="tl-role">SSC</h3>
+              <p class="tl-company">Maharashtra State Board</p>
+            </div>
+            <p class="tl-meta">2017 · 80.80%</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="section-title reveal" style="font-size:20px; margin-top:56px;">Activities &amp; Achievements</h3>
+    <div class="grid reveal" style="margin-top:20px;">
+      <div class="card">
+        <strong>National Service Scheme (NSS)</strong>
+        <p class="muted">Attended a 7-day NSS camp organized by the university.</p>
+      </div>
+      <div class="card">
+        <strong>Google Cloud Facilitator Program</strong>
+        <p class="muted">Participated in the program and won swags.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="container">
+    <p class="eyebrow reveal">Get In Touch</p>
+    <h2 class="section-title reveal">Let's Build Something Together</h2>
+    <p class="section-sub reveal">Open to full-stack .NET roles, freelance work, and interesting conversations about software.</p>
+
+    <div class="contact-wrap">
+      <div class="contact-info reveal">
+        <div class="card">
+          <strong>📍 Location</strong>
+          <p class="muted">Baramati, Maharashtra, India</p>
+        </div>
+        <div class="card">
+          <strong>✉️ Email</strong>
+          <a href="mailto:pankajb.7100@gmail.com">pankajb.7100@gmail.com</a>
+        </div>
+        <div class="card">
+          <strong>📞 Phone</strong>
+          <a href="tel:+919822040515">+91 98220 40515</a>
+        </div>
+        <div class="social-row">
+          <a href="http://www.linkedin.com/in/pankaj-bhise-28a388211" aria-label="LinkedIn profile" title="LinkedIn">in</a>
+          <a href="#" aria-label="GitHub profile (add your link)" title="Add GitHub link">GH</a>
+        </div>
+      </div>
+
+      <form id="contactForm" class="reveal" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="cf-name">Name</label>
+            <input id="cf-name" name="name" type="text" placeholder="Your name" required />
+            <span class="error-msg" data-error-for="cf-name"></span>
+          </div>
+          <div class="field">
+            <label for="cf-email">Email</label>
+            <input id="cf-email" name="email" type="email" placeholder="you@example.com" required />
+            <span class="error-msg" data-error-for="cf-email"></span>
+          </div>
+        </div>
+
+        <div class="field full" style="margin-bottom:16px;">
+          <label for="cf-subject">Subject</label>
+          <input id="cf-subject" name="subject" type="text" placeholder="What's this about?" required />
+          <span class="error-msg" data-error-for="cf-subject"></span>
+        </div>
+
+        <div class="field full" style="margin-bottom:16px;">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" placeholder="Tell me a bit about the opportunity or project..." required></textarea>
+          <span class="error-msg" data-error-for="cf-message"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> Pankaj Bhise. Built with <span class="heart">♥</span> and vanilla HTML/CSS/JS.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
